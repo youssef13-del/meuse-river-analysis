@@ -1,0 +1,20 @@
+# Local inputs, generated tables, reports and audit trails
+/data/
+/logs/
+/Logs/
+/reports/
+/matching_exports/
+/meuse_data/
+*.zip
+*.csv
+*.jsonl
+*.parquet
+*.ipynb
+*.pdf
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
